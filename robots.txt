@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinho5424-bot.github.io/ninja-survival/sitemap.xml
