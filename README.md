@@ -1,4 +1,4 @@
-# 닌자 서바이벌 / Ninja Survival
+# 응애 서바이벌 / Baby Survival
 
 플레이: https://jinho5424-bot.github.io/ninja-survival/ (암호 필요)
 
