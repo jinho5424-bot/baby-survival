@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "usage-limit-reducer": {
+      "commit": "9e88d623ac4331478f01b2515bcb8042262922d4",
+      "computedHash": "f2d6e5c35ed08b6ef4003d737c91b784602e374c34ffe8ce1a9930aeb721c47d",
+      "skillPath": "SKILL.md",
+      "source": "dubibubii/usage-limit-reducer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
